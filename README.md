@@ -1,14 +1,25 @@
-# My Portfolio
+# Data Science & Machine Learning Portfolio
 
-Welcome to my project portfolio! Here you'll find a collection of my works related to **Machine Learning**, **Data Science**, and **Artificial Intelligence**.
+Welcome to my portfolio! Here you can find my projects in **Machine Learning, Data Science, and Artificial Intelligence**, with a focus on real-world applications.
 
 ## Projects
 
-1. [PredictionChurn](https://github.com/martinabavetta7/discoverchurnbymb) - A project for predicting customer churn using a machine learning model.
-2. Project 2 (soon)
-3. Project 3 (soon)
+### 🔹 Customer Churn Prediction
+📌 https://github.com/martinabavetta7/discoverchurnbymb  
 
-Each folder contains:
-- The source code files.
-- A `README.md` file with instructions on how to run the project.
-- Any datasets or images generated from the project.
+Machine learning project focused on predicting customer churn in the banking sector.
+
+- Models: Random Forest, Gradient Boosting, Logistic Regression, SVM, KNN, XGBoost  
+- Techniques: Hyperparameter tuning, SMOTE (class imbalance handling)  
+- Tools: Python, scikit-learn, pandas, Streamlit  
+- Output: Interactive web app for real-time predictions  
+
+## More projects coming soon...
+
+---
+
+## What you will find in each project
+- Clean and structured code  
+- Model development and evaluation  
+- Data analysis and visualization  
+- Practical applications with real-world datasets  
