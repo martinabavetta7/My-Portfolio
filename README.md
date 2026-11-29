@@ -1,6 +1,6 @@
 # Data Science & Machine Learning Portfolio
 
-Welcome to my little world! :)
+Welcome again to my personal portfolio!
 
 Here, you will find projects in **Data Science, Machine Learning and Artificial Intelligence**, exploring how data can help us uncover meaningful insights, better understand the world, and make informed decisions.
 
