@@ -10,7 +10,7 @@ Just like in life, every dataset has a story to tell!
 
 This project focuses on sales KPIs and customer metrics to extract meaningful insights and develop actionable business recommendations from raw transactional data.
 
-## Link to the Project: 
+## Link to the Project: https://github.com/martinabavetta7/E-commerce-sales-and-customer-analytics-project
 
 ## Project Components
 Data Exploration, Data Cleaning and Preprocessing, Feature Engineering (creation of new variables), Business and Customer KPI Analysis, Data Visualization through graphs and tables.
