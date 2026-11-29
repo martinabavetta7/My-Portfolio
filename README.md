@@ -1,25 +1,27 @@
 # Data Science & Machine Learning Portfolio
 
-Welcome to my portfolio! Here you can find my projects in **Machine Learning, Data Science, and Artificial Intelligence**, with a focus on real-world applications.
+Welcome to my little world! :)
 
-## Projects
+Here, you will find projects in **Data Science, Machine Learning and Artificial Intelligence**, exploring how data can help us uncover meaningful insights, better understand the world, and make informed decisions.
 
-### 🔹 Customer Churn Prediction
-📌 https://github.com/martinabavetta7/discoverchurnbymb  
+Just like in life, every dataset has a story to tell!
 
-Machine learning project focused on predicting customer churn in the banking sector.
+## First Project: E-Commerce Sales & Customer Analytics
 
-- Models: Random Forest, Gradient Boosting, Logistic Regression, SVM, KNN, XGBoost  
-- Techniques: Hyperparameter tuning, SMOTE (class imbalance handling)  
-- Tools: Python, scikit-learn, pandas, Streamlit  
-- Output: Interactive web app for real-time predictions  
+This project focuses on sales KPIs and customer metrics to extract meaningful insights and develop actionable business recommendations from raw transactional data.
 
-## More projects coming soon...
+## Link to the Project: 
 
----
+## Project Components
+Data Exploration, Data Cleaning and Preprocessing, Feature Engineering (creation of new variables), Business and Customer KPI Analysis, Data Visualization through graphs and tables.
 
-## What you will find in each project
-- Clean and structured code  
-- Model development and evaluation  
-- Data analysis and visualization  
-- Practical applications with real-world datasets  
+## Progamming Language and Libraries
+Python (libraries: Pandas, Numpy, Matplotlib and Numpy)
+
+## Important information
+Each project includes clear and detailed comments explaining the code, data analysis steps, tables and visualizations, making the workflow and results easier to understand.
+
+## Contacts
+E-mail: martibavetta@gmail.com
+
+
